@@ -26,39 +26,43 @@ Tap based control. Character is going to the same direction as players tapping.
 * Scenes
   1. Mainscene
   2. Gameplay
-  3. Scoreboard
+  3. Game Over
 * Nodes/Sprites
-  1. Virtual player
-  2. Nutritious food
-  3. Toxic food
-  4. Boost
-  5. Snail
-  6. Laser
-  7. Plus-10
-  8. Minus-10  
+  1. Jellybaby
+  2. plus1Donut
+  3. Venom
+  4. Plus-5sec
+  5. Minus-5
+  6. plus3Donut
+  7. Plus-3
+  8. Minus-10
+  9. plus5Donut  
 
 # MVP Milestones
 ## Week 1(7/13~7/17/2015)
 
 * Implement the maze(tiles) CCColor
-* Implement spotlight
 
-## Week 2(7/20~7/24/2015) -- finishing a playable build
 
-* Character movement
-* Time limit
-* Score
-* Spotlight moves with the character
+## Week 2(7/20~7/24/2015) 
+
+*Implement the Maze
 
 ## Week 3(7/27~7/31/2015)
 
-* Implement the food
-* User test and feedback
+* Character Movement(load the character to the touch location)
+* Time limit
+* Title
+* Game Over
+* Implement the powerups(implement powerups to the grid)
+
 
 ## Week 4(8/3~8/7/2015) 
-
-* Implement the powerups
-* User test and feedback
+* Character Movement(get to the adjacent tile, check tiles connected direction)
+* Score
+* Implement tutorial
+* Add sound effect
+* Powerups (make the powerups disappear when the character gets them)
 
 ## Week 5(8/10~8/14/2015) 
 
